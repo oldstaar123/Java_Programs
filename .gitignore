@@ -1,0 +1,17 @@
+# Ignore Windows executables and build files
+*.exe
+*.out
+*.class
+*.txt
+
+# Ignore JSON files
+*.json
+# Ignore object files (optional)
+*.o
+*.obj
+
+# Ignore common build folders (optional)
+/bin/
+/build/
+/Debug/
+/Release/
